@@ -11,9 +11,15 @@ const Card = ({id, titulo, capa}) => {
     return(
         <div className={styles.container}>
             <Link className={styles.link} to={`/${id}`}>
-                <img src={capa} alt={titulo} className={styles.capa}/>
-                <h2>{titulo}</h2>
+                <div className={styles.imagemWrapper}>
+                    <img src={capa} alt={titulo} className={styles.capa} />
+
+                    <div className={styles.detalhes}>
+                    <h2>{titulo}</h2>
+                    </div>
+                </div>
             </Link>
+
             <img 
                 src={icone} 
                 alt="Favoritar filme" 
